@@ -27,9 +27,14 @@ Components normalitzats 0–1; CLAM sobre 100.
 | gpt-oss-120b (MXFP4) * | 56,4 | 0,66 | 0,38 | 0,65 | 0,37 | 0,40 | 0,71 | 0,79 |
 | Mistral Small 4 (UD-Q4_K_M) | 48,5 | 0,53 | 0,25 | 0,60 | 0,37 | 0,41 | 0,58 | 0,65 |
 | ALIA-40b-2601 (Q8_0) | 47,1 | 0,46 | 0,43 | 0,38 | 0,33 | 0,41 | 0,34 | 0,93 |
+| ALIA-40b-**2605** (Q8_0) † | 57,0 | 0,47 | 0,47 | 0,74 | 0,49 | 0,43 | 0,62 | 0,77 |
 | Apertus-8B-2509 (Q8_0) | 45,7 | 0,23 | 0,24 | 0,71 | 0,42 | 0,31 | 0,55 | 0,74 |
 
 \* **gpt-oss-120b, tractament excepcional**: vegeu `../gpt-oss-excepcio.md`. El format Harmony del model no té mode sense raonament, de manera que va córrer amb l'esforç de raonament al mínim (`low`) en lloc de la condició comuna de raonament desactivat, i amb el marge de tokens ampliat perquè la resposta capiga darrere del segment de raonament. El seu número no és estrictament comparable als altres set.
+
+## Actualitzacions
+
+† **ALIA-40b-instruct-2605** (afegida l'1/10/2026): la revisió del BSC posterior a la nostra tanda, mesurada aquí en Q8_0 — quantització que la taula de Softcatalà no cobreix (ells publiquen la Q4_K_M de mradermacher, CLAM 58,0; la nostra Q8 dona 57,0, amb tots els components a ±0,03: validació creuada un cop més). Comparada amb la 2601 en les mateixes condicions i quantització, el salt és del model, no de l'entorn: IFEval 0,34 → 0,62, CLUB F1 0,38 → 0,74, respostes invàlides del 9,2% a zero — l'obediència era el seu taló i l'han arreglada — amb un peatge mesurable: el Mantinc baixa de 0,93 a 0,77. La fila de la 2601 es conserva com a referència històrica de la versió que vam avaluar originalment.
 
 ## Lectures destacades
 
