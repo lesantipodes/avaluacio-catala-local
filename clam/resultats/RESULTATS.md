@@ -34,7 +34,7 @@ Components normalitzats 0–1; CLAM sobre 100.
 
 ## Actualitzacions
 
-† **ALIA-40b-instruct-2605** (afegida l'1/10/2026): la revisió del BSC posterior a la nostra tanda, mesurada aquí en Q8_0 — quantització que la taula de Softcatalà no cobreix (ells publiquen la Q4_K_M de mradermacher, CLAM 58,0; la nostra Q8 dona 57,0, amb tots els components a ±0,03: validació creuada un cop més). Comparada amb la 2601 en les mateixes condicions i quantització, el salt és del model, no de l'entorn: IFEval 0,34 → 0,62, CLUB F1 0,38 → 0,74, respostes invàlides del 9,2% a zero — l'obediència era el seu taló i l'han arreglada — amb un peatge mesurable: el Mantinc baixa de 0,93 a 0,77. La fila de la 2601 es conserva com a referència històrica de la versió que vam avaluar originalment.
+† **ALIA-40b-instruct-2605** (afegida l'1/10/2026): la revisió del BSC posterior a la nostra tanda, mesurada aquí en Q8_0 — quantització que la taula de Softcatalà no cobreix (ells publiquen la Q4_K_M de mradermacher, CLAM 58,0; la nostra Q8 dona 57,0, amb tots els components a ±0,03: validació creuada un cop més). Comparada amb la 2601 en les mateixes condicions i quantització, el salt és del model, no de l'entorn: IFEval 0,34 → 0,62, CLUB F1 0,38 → 0,74, respostes invàlides del 9,2% a zero — l'obediència era el seu taló d'Aquil·les i l'han arreglada — amb un peatge mesurable: el Mantinc baixa de 0,93 a 0,77. La fila de la 2601 es conserva com a referència històrica de la versió que vam avaluar originalment.
 
 ## Lectures destacades
 
