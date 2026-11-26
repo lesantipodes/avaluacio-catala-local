@@ -1,19 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-TANDA CLAM (harness ai-eval-catalan de Softcatalà) en una màquina local — 09/2026
-Per a cada model: registra'l al harness si cal, serveix-lo amb llama-server,
-executa les avaluacions CLAM contra el servidor propi i passa al següent.
-Reprendible: el harness salta els models amb JSON de resultats ja escrit.
+TANDA CLAM (ai-eval-catalan, Softcatalà) a la Felícia — v7, 26/11/2026 (afegeix ALIA-2606 i Qwen3.8 quant UD3.1; clau "path" per fixar un snapshot concret)
+Per a cada model: registra'l al harness si cal, serveix-lo amb llama-server
+(--reasoning off, com fa Softcatalà), executa les avaluacions CLAM contra el
+servidor propi i passa al següent. Reprendible: el harness salta els models
+amb JSON de resultats ja escrit.
 
-El raonament el desactiva el mateix harness a cada petició (condició comuna de
-la taula de Softcatalà). Excepció: gpt-oss-120b, que pel format Harmony no pot
-desactivar-lo i corre amb l'esforç al mínim — vegeu gpt-oss-excepcio.md, que
-inclou el pedaç necessari a llm/inference.py del harness.
-
-Ús:  python3 clam_run.py            (tots, en ordre)
-     python3 clam_run.py --models muse-glimmer-30b-felicia
-     python3 clam_run.py --models gpt-oss-120b-felicia --n-samples 20 --benchmarks catcola
+Ús:  python3 clam_run.py            (tots, en ordre de prioritat)
+     python3 clam_run.py --models muse-glimmer-30b qwen3.8-27b
 """
 import argparse, json, os, re, socket, subprocess, sys, time, urllib.request
 
@@ -49,9 +44,28 @@ MODELS = [
     {"name": "apertus-8b-felicia", "pattern": "*Apertus-8B*Q8_0*.gguf", "jinja": False,
      "reg": {"display_name": "apertus-8b-felicia", "output": "evals/results_apertus_8b_felicia.json",
              "args": ["--model", "unsloth/Apertus-8B-Instruct-2509-GGUF:Q8_0"], "params_b": 8.0, "quantization": "q8"}},
-    {"name": "alia-40b-felicia", "pattern": "*ALIA-40b*Q8_0*.gguf", "jinja": False,
+    {"name": "alia-40b-felicia", "pattern": "*ALIA-40b-instruct-2601*Q8_0*.gguf", "jinja": False,
      "reg": {"display_name": "alia-40b-felicia", "output": "evals/results_alia_40b_felicia.json",
              "args": ["--model", "BSC-LT/ALIA-40b-instruct-2601-GGUF:Q8_0"], "params_b": 40.0, "quantization": "q8"}},
+    {"name": "alia-2605-felicia", "pattern": "*ALIA-40b-instruct-2605*Q8_0*.gguf", "jinja": False,
+     "reg": {"display_name": "alia-2605-felicia", "output": "evals/results_alia_2605_felicia.json",
+             "args": ["--model", "mradermacher/ALIA-40b-instruct-2605-GGUF:Q8_0"], "params_b": 40.0, "quantization": "q8"}},
+    {"name": "inkling2-mini-felicia", "pattern": "Inkling-2-Mini-UD-Q4_K_XL.gguf", "jinja": True,
+     "reg": {"display_name": "inkling2-mini-felicia", "output": "evals/results_inkling2_mini_felicia.json",
+             "args": ["--model", "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_XL"], "params_b": 26.0, "quantization": "q4"}},
+    {"name": "inkling2-mini-low-felicia", "pattern": "Inkling-2-Mini-UD-Q4_K_XL.gguf", "jinja": True, "reasoning_off": False, "template_kwargs": '{"reasoning_effort": "low"}',
+     "reg": {"display_name": "inkling2-mini-low-felicia", "output": "evals/results_inkling2_mini_low_felicia.json",
+             "args": ["--model", "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_XL"], "params_b": 26.0, "quantization": "q4"}},
+    {"name": "qwen3.5-4b-felicia", "pattern": "*Qwen3.5-4B*Q4_K_M*.gguf", "jinja": True,
+     "reg": {"display_name": "qwen3.5-4b-felicia", "output": "evals/results_qwen3_5_4b_felicia.json",
+             "args": ["--model", "unsloth/Qwen3.5-4B-GGUF:Q4_K_M"], "params_b": 4.0, "quantization": "q4"}},
+    {"name": "alia-2606-felicia", "pattern": "ALIA-40b-instruct-2606-Q8_0.gguf", "jinja": False,
+     "reg": {"display_name": "alia-2606-felicia", "output": "evals/results_alia_2606_felicia.json",
+             "args": ["--model", "BSC-LT/ALIA-40b-instruct-2606-GGUF:Q8_0"], "params_b": 40.0, "quantization": "q8"}},
+    {"name": "qwen3.8-27b-ud31-felicia", "jinja": True,
+     "path": "/dades/models/hf/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+     "reg": {"display_name": "qwen3.8-27b-ud31-felicia", "output": "evals/results_qwen3_8_27b_ud31_felicia.json",
+             "args": ["--model", "unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL"], "params_b": 27.0, "quantization": "q4"}},
 ]
 
 MARKER = "# --- MODELS DE LA FELÍCIA (afegits per clam_run.py"
@@ -70,7 +84,7 @@ def register_models():
         src = src[:src.index(MARKER)].rstrip() + "\n"
         log("registre: bloc anterior de la Felícia retirat")
     extres = [m["reg"] for m in MODELS]
-    bloc = ("\n\n" + MARKER + ", 13/09/2026; regenerat per v2) ---\nMODELS += " +
+    bloc = ("\n\n" + MARKER + ", 13/09/2026; regenerat per v7) ---\nMODELS += " +
             json.dumps(extres, ensure_ascii=False, indent=4) + "\n")
     open(cfg, "w", encoding="utf-8").write(src + bloc)
     log(f"registre: {len(extres)} entrades de la Felícia escrites")
@@ -102,12 +116,12 @@ def wait_health(deadline):
     return False
 
 def run_model(m):
-    path = find_gguf(m["pattern"])
-    if not path:
-        log(f"ERROR {m['name']}: cap GGUF per a {m['pattern']}")
+    path = m.get("path") or find_gguf(m["pattern"])
+    if not path or not os.path.exists(path):
+        log(f"ERROR {m['name']}: cap GGUF per a {m.get('path') or m['pattern']}")
         return False
     kill_server()
-    cmd = [LLAMA_SERVER, "-m", path, "--no-mmap", "-ngl", "99", "-c", "8192",
+    cmd = [LLAMA_SERVER, "-m", path, "--load-mode", "none", "-ngl", "99", "-c", "8192",
            "--host", "127.0.0.1", "--port", str(PORT)]
     if m.get("reasoning_off", True):
         cmd += ["--reasoning", "off"]
