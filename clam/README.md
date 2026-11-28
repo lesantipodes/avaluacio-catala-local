@@ -16,6 +16,10 @@ La taula publicada de Softcatalà cobreix models executables en RAM de consum. U
 | Muse Glimmer 30B | UD-Q4_K_XL (Unsloth) | **àncora**: quantització idèntica a la de la taula publicada |
 | Qwen3.8-27B | UD-Q4_K_XL (Unsloth) | àncora (la taula publicada usa UD-Q4_K_M) |
 | Gemma 4 26B-A4B | UD-Q4_K_M (Unsloth) | àncora (la taula publicada usa bartowski Q4_K_M) |
+| Inkling 2 Mini (nov. 2026) | UD-Q4_K_XL (Unsloth) | no cobert; model nou (looped transformer); tractament excepcional |
+| Qwen3.5-4B (nov. 2026) | Q4_K_M | àncora de la build nova de llama.cpp (quant idèntica a la publicada) |
+| ALIA-40b-instruct-2606 (nov. 2026) | Q8_0 (GGUF oficial) | no cobert en Q8; revisió nova del BSC |
+| Qwen3.8-27B, quant UD3.1 (nov. 2026) | UD-Q4_K_XL (Unsloth, 11/11/2026) | re-execució: el fitxer de la taula va ser requantitzat |
 
 ## Condicions — llegiu això abans de comparar números
 
@@ -23,8 +27,8 @@ Aquests resultats i els de la taula publicada de Softcatalà **no són directame
 
 1. **Quantitzacions**: la taula publicada fa servir Q4_K_M pla; aquí hi ha quantitzacions dinàmiques d'Unsloth (UD), MXFP4 de fàbrica i Q8_0 segons el model (columna de dalt). L'àncora de quantització idèntica és Muse Glimmer 30B.
 2. **Maquinari i backend** diferents (memòria unificada + Vulkan/RADV).
-3. **Raonament**: desactivat, la mateixa condició que documenta Softcatalà (el harness l'imposa a cada petició). Excepció: **gpt-oss-120b**, que pel format Harmony no pot desactivar-lo i va córrer amb l'esforç al mínim — vegeu `gpt-oss-excepcio.md`.
-4. **Versions**: harness i conjunts de dades en la versió del repositori del 13/09/2026; taula publicada de referència, versió del 06/09/2026.
+3. **Raonament**: desactivat, la mateixa condició que documenta Softcatalà (el harness l'imposa a cada petició). Excepcions: **gpt-oss-120b** (format Harmony) i **Inkling 2 Mini** (looped transformer), que no poden desactivar-lo i van córrer amb l'esforç al mínim i marge de tokens ampliat — vegeu `excepcions-harness.md`.
+4. **Versions**: harness i conjunts de dades en la versió del repositori del 13/09/2026 (setembre-octubre) i del 30/09/2026 (novembre); taula publicada de referència, versió del 06/09/2026. llama.cpp build 10622 (setembre-octubre) i 12737 (novembre); l'àncora Qwen3.5-4B (56,8 local / 57,3 publicat, quant idèntica) acota l'efecte del canvi de motor.
 
 Les tres àncores existeixen exactament per mesurar l'efecte agregat d'aquestes diferències: si els seus CLAM re-executats aquí queden a prop dels publicats, la comparació de la resta és raonable, sempre amb aquest marge com a barra d'error implícita.
 
@@ -32,8 +36,8 @@ Les tres àncores existeixen exactament per mesurar l'efecte agregat d'aquestes 
 
 - `clam_run.py` — orquestrador: registra els models al harness, serveix cadascun amb llama-server i executa `run_evals.py` contra el servidor propi (`--llama-server-url`).
 - `resultats/` — els JSON per model tal com els escriu el harness (`results_*_felicia.json`) i la taula agregada amb la validació d'àncores (`RESULTATS.md`).
-- `gpt-oss-excepcio.md` — el tractament excepcional de gpt-oss-120b i el pedaç del harness que el fa mesurable, ofert com a contribució upstream.
+- `excepcions-harness.md` — els tractaments excepcionals (gpt-oss-120b, Inkling 2 Mini) i els tres pedaços locals del harness que els fan mesurables, amb el procediment per reaplicar-los; oferts com a contribució upstream.
 
 ## Reproducció
 
-Amb el harness de Softcatalà clonat i el seu entorn instal·lat (`uv sync` dins de `llm/`; Python ≤3.13), i els GGUF al disc: `python3 clam_run.py`. Cada model necessita d'una a dotze hores segons la seva velocitat de generació; l'orquestrador els encadena i és reprendible (el harness salta els models amb resultats ja escrits).
+Amb el harness de Softcatalà clonat i el seu entorn instal·lat (`uv sync` dins de `llm/`; Python ≤3.13), i els GGUF al disc: `python3 clam_run.py`. Cada model necessita d'una a quinze hores segons la seva velocitat de generació (l'ALIA-40b, 15 h); l'orquestrador els encadena i és reprendible (el harness salta els models amb resultats ja escrits).
