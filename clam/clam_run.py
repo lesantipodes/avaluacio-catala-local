@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-TANDA CLAM (ai-eval-catalan, Softcatalà) a la Felícia — v7, 26/11/2026 (afegeix ALIA-2606 i Qwen3.8 quant UD3.1; clau "path" per fixar un snapshot concret)
+TANDA CLAM (ai-eval-catalan, Softcatalà) a la Felícia — v8, 04/12/2026 (afegeix Apertus v1.5 8B, GGUF propi; --models imposa l'ordre d'execució)
 Per a cada model: registra'l al harness si cal, serveix-lo amb llama-server
 (--reasoning off, com fa Softcatalà), executa les avaluacions CLAM contra el
 servidor propi i passa al següent. Reprendible: el harness salta els models
@@ -66,6 +66,18 @@ MODELS = [
      "path": "/dades/models/hf/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_XL.gguf",
      "reg": {"display_name": "qwen3.8-27b-ud31-felicia", "output": "evals/results_qwen3_8_27b_ud31_felicia.json",
              "args": ["--model", "unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL"], "params_b": 27.0, "quantization": "q4"}},
+    {"name": "apertus-1.5-8b-felicia", "jinja": True,
+     "path": "/dades/models/gguf-propis/Apertus-v1.5-8B-Q8_0.gguf",
+     "reg": {"display_name": "apertus-1.5-8b-felicia", "output": "evals/results_apertus_1_5_8b_felicia.json",
+             "args": ["--model", "lesantipodes/Apertus-v1.5-8B-GGUF:Q8_0"], "params_b": 8.0, "quantization": "q8"}},
+    {"name": "qwen4-35b-felicia", "jinja": True,
+     "path": "/dades/models/hf/manual/unsloth--Qwen4-35B-A3B-GGUF/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+     "reg": {"display_name": "qwen4-35b-felicia", "output": "evals/results_qwen4_35b_felicia.json",
+             "args": ["--model", "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_XL"], "params_b": 35.0, "quantization": "q4"}},
+    {"name": "gemma4-31b-felicia", "jinja": True,
+     "path": "/dades/models/hf/manual/unsloth--gemma-4-31B-it-GGUF/gemma-4-31B-it-UD-Q4_K_XL.gguf",
+     "reg": {"display_name": "gemma4-31b-felicia", "output": "evals/results_gemma4_31b_felicia.json",
+             "args": ["--model", "unsloth/gemma-4-31B-it-GGUF:UD-Q4_K_XL"], "params_b": 31.0, "quantization": "q4"}},
 ]
 
 MARKER = "# --- MODELS DE LA FELÍCIA (afegits per clam_run.py"
@@ -84,7 +96,7 @@ def register_models():
         src = src[:src.index(MARKER)].rstrip() + "\n"
         log("registre: bloc anterior de la Felícia retirat")
     extres = [m["reg"] for m in MODELS]
-    bloc = ("\n\n" + MARKER + ", 13/09/2026; regenerat per v7) ---\nMODELS += " +
+    bloc = ("\n\n" + MARKER + ", 13/09/2026; regenerat per v8) ---\nMODELS += " +
             json.dumps(extres, ensure_ascii=False, indent=4) + "\n")
     open(cfg, "w", encoding="utf-8").write(src + bloc)
     log(f"registre: {len(extres)} entrades de la Felícia escrites")
@@ -168,9 +180,16 @@ def main():
     log("=== TANDA CLAM a la Felícia — harness ai-eval-catalan (Softcatalà) ===")
     register_models()
     res = {}
-    for m in MODELS:
-        if args.models and m["name"] not in args.models:
-            continue
+    per_nom = {m["name"]: m for m in MODELS}
+    if args.models:
+        desconeguts = [n for n in args.models if n not in per_nom]
+        if desconeguts:
+            log(f"ERROR: models desconeguts: {', '.join(desconeguts)}")
+            sys.exit(1)
+        tria = [per_nom[n] for n in args.models]   # l'ordre de --models mana
+    else:
+        tria = MODELS
+    for m in tria:
         res[m["name"]] = run_model(m)
     ok = [k for k, v in res.items() if v]
     ko = [k for k, v in res.items() if not v]

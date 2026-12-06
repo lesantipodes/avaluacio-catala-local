@@ -20,6 +20,9 @@ La taula publicada de Softcatalà cobreix models executables en RAM de consum. U
 | Qwen3.5-4B (nov. 2026) | Q4_K_M | àncora de la build nova de llama.cpp (quant idèntica a la publicada) |
 | ALIA-40b-instruct-2606 (nov. 2026) | Q8_0 (GGUF oficial) | no cobert en Q8; revisió nova del BSC |
 | Qwen3.8-27B, quant UD3.1 (nov. 2026) | UD-Q4_K_XL (Unsloth, 11/11/2026) | re-execució: el fitxer de la taula va ser requantitzat |
+| Apertus v1.5 8B (des. 2026) | Q8_0 (GGUF propi, convertit dels pesos oficials; només text) | no cobert; cap quantització publicada |
+| Qwen4-35B-A3B (des. 2026) | UD-Q4_K_XL (Unsloth) | no cobert; model publicat el 03/12/2026 |
+| Gemma 4 31B (des. 2026) | UD-Q4_K_XL (Unsloth) | no cobert |
 
 ## Condicions — llegiu això abans de comparar números
 
@@ -28,7 +31,7 @@ Aquests resultats i els de la taula publicada de Softcatalà **no són directame
 1. **Quantitzacions**: la taula publicada fa servir Q4_K_M pla; aquí hi ha quantitzacions dinàmiques d'Unsloth (UD), MXFP4 de fàbrica i Q8_0 segons el model (columna de dalt). L'àncora de quantització idèntica és Muse Glimmer 30B.
 2. **Maquinari i backend** diferents (memòria unificada + Vulkan/RADV).
 3. **Raonament**: desactivat, la mateixa condició que documenta Softcatalà (el harness l'imposa a cada petició). Excepcions: **gpt-oss-120b** (format Harmony) i **Inkling 2 Mini** (looped transformer), que no poden desactivar-lo i van córrer amb l'esforç al mínim i marge de tokens ampliat — vegeu `excepcions-harness.md`.
-4. **Versions**: harness i conjunts de dades en la versió del repositori del 13/09/2026 (setembre-octubre) i del 30/09/2026 (novembre); taula publicada de referència, versió del 06/09/2026. llama.cpp build 10622 (setembre-octubre) i 12737 (novembre); l'àncora Qwen3.5-4B (56,8 local / 57,3 publicat, quant idèntica) acota l'efecte del canvi de motor.
+4. **Versions**: harness i conjunts de dades en la versió del repositori del 13/09/2026 (setembre-octubre) i del 30/09/2026 (novembre i desembre); taula publicada de referència, versió del 06/09/2026. llama.cpp build 10622 (setembre-octubre), 12737 (novembre) i 12986 (desembre); l'àncora Qwen3.5-4B (56,8 local / 57,3 publicat, quant idèntica) acota l'efecte del canvi de motor.
 
 Les tres àncores existeixen exactament per mesurar l'efecte agregat d'aquestes diferències: si els seus CLAM re-executats aquí queden a prop dels publicats, la comparació de la resta és raonable, sempre amb aquest marge com a barra d'error implícita.
 
