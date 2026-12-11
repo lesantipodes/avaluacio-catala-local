@@ -1,0 +1,69 @@
+{
+  "model": "ggml-org/gpt-oss-120b-GGUF:MXFP4",
+  "display_name": "gpt-oss-120b-flores8-felicia",
+  "cloud": false,
+  "params_b": 120.0,
+  "memory_gb": 127.5,
+  "evaluated_at": "2026-12-10T21:35:27+00:00",
+  "benchmarks": {
+    "flores": {
+      "catalan_bench_flores_de-ca": {
+        "name": "catalan_bench_flores_de-ca",
+        "alias": "catalan_bench_flores_de-ca",
+        "sample_len": 400,
+        "n": 389,
+        "comet": 0.8539788384364013
+      },
+      "catalan_bench_flores_fr-ca": {
+        "name": "catalan_bench_flores_fr-ca",
+        "alias": "catalan_bench_flores_fr-ca",
+        "sample_len": 400,
+        "n": 400,
+        "comet": 0.8660456164181233
+      },
+      "catalan_bench_flores_it-ca": {
+        "name": "catalan_bench_flores_it-ca",
+        "alias": "catalan_bench_flores_it-ca",
+        "sample_len": 400,
+        "n": 399,
+        "comet": 0.864136647012897
+      },
+      "catalan_bench_flores_pt-ca": {
+        "name": "catalan_bench_flores_pt-ca",
+        "alias": "catalan_bench_flores_pt-ca",
+        "sample_len": 400,
+        "n": 399,
+        "comet": 0.8695932538587049
+      },
+      "catalan_bench_flores_ca-de": {
+        "name": "catalan_bench_flores_ca-de",
+        "alias": "catalan_bench_flores_ca-de",
+        "sample_len": 400,
+        "n": 394,
+        "comet": 0.8523852052119782
+      },
+      "catalan_bench_flores_ca-fr": {
+        "name": "catalan_bench_flores_ca-fr",
+        "alias": "catalan_bench_flores_ca-fr",
+        "sample_len": 400,
+        "n": 398,
+        "comet": 0.8669585416364909
+      },
+      "catalan_bench_flores_ca-it": {
+        "name": "catalan_bench_flores_ca-it",
+        "alias": "catalan_bench_flores_ca-it",
+        "sample_len": 400,
+        "n": 399,
+        "comet": 0.8770184799244529
+      },
+      "catalan_bench_flores_ca-pt": {
+        "name": "catalan_bench_flores_ca-pt",
+        "alias": "catalan_bench_flores_ca-pt",
+        "sample_len": 400,
+        "n": 400,
+        "comet": 0.8827223474532366
+      }
+    }
+  },
+  "flores_comet_checkpoint": "Unbabel/wmt22-comet-da"
+}

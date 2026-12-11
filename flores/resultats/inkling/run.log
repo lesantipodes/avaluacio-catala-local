@@ -1,0 +1,38 @@
+[11/12 10:51:51] === PROVA === 20 frases · de-ca i ca-de · configuracions: low, off, low-stop
+[11/12 10:51:57] servidor a punt en 6 s · configuració «low» · --jinja
+[11/12 10:54:03] low de-ca: 20 frases en 126 s · buides: 0 · amb raonament: 20 · tokens (mediana/p90/màx): 333/643/898 · final: {'stop': 20} · exemple: ««Ara tenim ratolins de 4 mesos que tenien diabetis i ja no en tenen», afegí ell.»
+[11/12 10:55:54] low ca-de: 20 frases en 111 s · buides: 0 · amb raonament: 20 · tokens (mediana/p90/màx): 299/529/593 · final: {'stop': 20} · exemple: «Jetzt haben wir vier Monate alte Mäuse, die nicht diabetisch sind, obwohl sie es»
+[11/12 10:56:04] servidor a punt en 6 s · configuració «off» · --jinja --reasoning off
+[11/12 10:57:58] off de-ca: 20 frases en 114 s · buides: 0 · amb raonament: 20 · tokens (mediana/p90/màx): 325/539/797 · final: {'stop': 20} · exemple: ««Ara tenim ratolins de 4 mesos que tenien diabetis i ara ja no en tenen», afegí »
+[11/12 11:00:02] off ca-de: 20 frases en 124 s · buides: 0 · amb raonament: 20 · tokens (mediana/p90/màx): 323/521/660 · final: {'stop': 20} · exemple: «Jetzt haben wir vier Monate alte Mäuse, die nicht diabetisch sind, obwohl sie es»
+[11/12 11:00:12] servidor a punt en 6 s · configuració «low-stop» · --jinja
+[11/12 11:00:49] low-stop de-ca: 20 frases en 37 s · buides: 15 · amb raonament: 20 · tokens (mediana/p90/màx): 25/213/438 · final: {'stop': 20} · exemple: «»
+[11/12 11:02:28] low-stop ca-de: 20 frases en 99 s · buides: 15 · amb raonament: 20 · tokens (mediana/p90/màx): 132/352/2048 · final: {'stop': 19, 'length': 1} · exemple: «»
+[11/12 11:02:32] === FI DE LA PROVA ===
+[11/12 11:11:09] === TANDA FLORES DE L'INKLING v1 === configuració «low» · direccions: de-ca, fr-ca, it-ca, pt-ca, en-ca, es-ca, ca-de, ca-fr, ca-it, ca-pt, ca-en, ca-es · 400 frases
+[11/12 11:11:13] servidor a punt en 4 s · configuració «low» · --jinja
+[11/12 11:44:22] low de-ca: 400 frases en 1989 s · buides: 3 · amb raonament: 400 · tokens (mediana/p90/màx): 299/459/2048 · final: {'stop': 397, 'length': 3} · exemple: ««Ara tenim ratolins de 4 mesos que tenien diabetis i ara ja no en tenen», afegí »
+[11/12 12:14:12] low fr-ca: 400 frases en 1790 s · buides: 0 · amb raonament: 400 · tokens (mediana/p90/màx): 268/418/607 · final: {'stop': 400} · exemple: ««Ara tenim ratolins de 4 mesos que no són diabètics, tot i que ho eren abans», v»
+[11/12 12:45:44] low it-ca: 400 frases en 1892 s · buides: 1 · amb raonament: 400 · tokens (mediana/p90/màx): 282/429/2048 · final: {'stop': 399, 'length': 1} · exemple: ««Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són», va»
+[11/12 13:17:59] low pt-ca: 400 frases en 1934 s · buides: 0 · amb raonament: 400 · tokens (mediana/p90/màx): 290/459/996 · final: {'stop': 400} · exemple: «"Ara tenim rates de 4 mesos d'edat que no són diabètiques i que abans eren diabè»
+[11/12 13:48:23] low en-ca: 400 frases en 1825 s · buides: 1 · amb raonament: 400 · tokens (mediana/p90/màx): 278/412/2048 · final: {'stop': 399, 'length': 1} · exemple: ««Ara tenim ratolins de 4 mesos que ja no són diabètics, que abans ho eren», va a»
+[11/12 14:19:27] low es-ca: 400 frases en 1863 s · buides: 0 · amb raonament: 400 · tokens (mediana/p90/màx): 284/434/1505 · final: {'stop': 400} · exemple: ««Actualment, tenim ratolins de quatre mesos d'edat que abans solien ser diabètic»
+[11/12 14:52:14] low ca-de: 400 frases en 1967 s · buides: 3 · amb raonament: 400 · tokens (mediana/p90/màx): 277/477/2048 · final: {'stop': 397, 'length': 3} · exemple: «Jetzt haben wir vier Monate alte Mäuse, die nicht diabetisch sind, obwohl sie es»
+[11/12 15:23:44] low ca-fr: 400 frases en 1890 s · buides: 0 · amb raonament: 400 · tokens (mediana/p90/màx): 284/481/840 · final: {'stop': 400} · exemple: «Nous avons maintenant des souris de quatre mois qui ne sont plus diabétiques, bi»
+[11/12 15:54:57] low ca-it: 400 frases en 1873 s · buides: 2 · amb raonament: 400 · tokens (mediana/p90/màx): 269/441/2048 · final: {'stop': 398, 'length': 2} · exemple: «Ora abbiamo topi di quattro mesi che non sono diabetici, sebbene lo fossero in p»
+[11/12 16:25:07] low ca-pt: 400 frases en 1810 s · buides: 1 · amb raonament: 400 · tokens (mediana/p90/màx): 267/418/2048 · final: {'stop': 399, 'length': 1} · exemple: «Agora temos camundongos de quatro meses que não são diabéticos, embora costumava»
+[11/12 16:50:39] low ca-en: 400 frases en 1532 s · buides: 2 · amb raonament: 400 · tokens (mediana/p90/màx): 208/354/2048 · final: {'stop': 398, 'length': 2} · exemple: «“Now we have four-month-old mice that are no longer diabetic, even though they u»
+[11/12 17:19:10] low ca-es: 400 frases en 1710 s · buides: 1 · amb raonament: 400 · tokens (mediana/p90/màx): 248/406/2048 · final: {'stop': 399, 'length': 1} · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo»
+[11/12 17:20:27] de-ca: COMET sobre les 400 frases = 0.8531 · buides: 3 · COMET només de les no buides = 0.8570 · 67 s
+[11/12 17:21:01] fr-ca: COMET sobre les 400 frases = 0.8692 · buides: 0 · COMET només de les no buides = 0.8692 · 33 s
+[11/12 17:22:06] it-ca: COMET sobre les 400 frases = 0.8649 · buides: 1 · COMET només de les no buides = 0.8663 · 66 s
+[11/12 17:22:39] pt-ca: COMET sobre les 400 frases = 0.8734 · buides: 0 · COMET només de les no buides = 0.8734 · 33 s
+[11/12 17:23:42] en-ca: COMET sobre les 400 frases = 0.8800 · buides: 1 · COMET només de les no buides = 0.8815 · 64 s
+[11/12 17:24:16] es-ca: COMET sobre les 400 frases = 0.8627 · buides: 0 · COMET només de les no buides = 0.8627 · 34 s
+[11/12 17:25:21] ca-de: COMET sobre les 400 frases = 0.8524 · buides: 3 · COMET només de les no buides = 0.8569 · 65 s
+[11/12 17:25:55] ca-fr: COMET sobre les 400 frases = 0.8721 · buides: 0 · COMET només de les no buides = 0.8721 · 34 s
+[11/12 17:27:00] ca-it: COMET sobre les 400 frases = 0.8804 · buides: 2 · COMET només de les no buides = 0.8834 · 64 s
+[11/12 17:28:03] ca-pt: COMET sobre les 400 frases = 0.8867 · buides: 1 · COMET només de les no buides = 0.8881 · 64 s
+[11/12 17:29:04] ca-en: COMET sobre les 400 frases = 0.8888 · buides: 2 · COMET només de les no buides = 0.8918 · 61 s
+[11/12 17:30:09] ca-es: COMET sobre les 400 frases = 0.8645 · buides: 1 · COMET només de les no buides = 0.8658 · 64 s
+[11/12 17:30:09] === FI ===

@@ -1,0 +1,38 @@
+[08/12 14:06:08] === TANDA FLORES AMPLIAT v1 === direccions: de-ca,fr-ca,it-ca,pt-ca,ca-de,ca-fr,ca-it,ca-pt
+[08/12 14:06:08] registre: bloc anterior de la Felícia retirat
+[08/12 14:06:08] registre: 27 entrades de la Felícia escrites
+[08/12 14:06:08] qwen4-35b-flores8-felicia: carregant Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+[08/12 14:06:18] qwen4-35b-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[08/12 15:28:52] qwen4-35b-flores8-felicia: harness acabat amb codi 0
+[08/12 15:28:52] qwen3.8-27b-ud31-flores8-felicia: carregant Qwen3.8-27B-UD-Q4_K_XL.gguf
+[08/12 15:28:57] qwen3.8-27b-ud31-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[08/12 19:18:36] qwen3.8-27b-ud31-flores8-felicia: harness acabat amb codi 0
+[08/12 19:18:36] gemma4-31b-flores8-felicia: carregant gemma-4-31B-it-UD-Q4_K_XL.gguf
+[08/12 19:18:46] gemma4-31b-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[08/12 23:47:15] gemma4-31b-flores8-felicia: harness acabat amb codi 0
+[08/12 23:47:15] apertus-1.5-8b-flores8-felicia: carregant Apertus-v1.5-8B-Q8_0.gguf
+[08/12 23:47:20] apertus-1.5-8b-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[09/12 01:21:57] apertus-1.5-8b-flores8-felicia: harness acabat amb codi 0
+[09/12 01:21:57] === FI === bé: qwen4-35b, qwen3.8-27b-ud31, gemma4-31b, apertus-1.5-8b | incidències: cap
+[10/12 14:05:55] === TANDA FLORES AMPLIAT v1 === direccions: de-ca,fr-ca,it-ca,pt-ca,ca-de,ca-fr,ca-it,ca-pt
+[10/12 14:05:55] registre: bloc anterior de la Felícia retirat
+[10/12 14:05:55] registre: 27 entrades de la Felícia escrites
+[10/12 14:05:55] qwen3.6-35b-flores8-felicia: carregant Qwen3.6-35B-A3B-Q4_K_M.gguf
+[10/12 14:06:05] qwen3.6-35b-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[10/12 15:04:40] qwen3.6-35b-flores8-felicia: harness acabat amb codi 0
+[10/12 15:04:40] muse-glimmer-30b-flores8-felicia: carregant Muse-Glimmer-30B-UD-Q4_K_XL.gguf
+[10/12 15:04:45] muse-glimmer-30b-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[10/12 18:30:18] muse-glimmer-30b-flores8-felicia: harness acabat amb codi 0
+[10/12 18:30:18] inkling2-mini-flores8-felicia: carregant Inkling-2-Mini-UD-Q4_K_XL.gguf
+[10/12 18:30:28] inkling2-mini-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[10/12 22:35:10] inkling2-mini-flores8-felicia: harness acabat amb codi 0
+[10/12 22:35:10] gpt-oss-120b-flores8-felicia: carregant gpt-oss-120b-MXFP4.gguf
+[10/12 22:35:25] gpt-oss-120b-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[11/12 00:05:18] gpt-oss-120b-flores8-felicia: harness acabat amb codi 0
+[11/12 00:05:18] small4-flores8-felicia: carregant Mistral-Small-4-119B-2603-UD-Q4_K_M-00001-of-00003.gguf
+[11/12 00:05:38] small4-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[11/12 01:44:53] small4-flores8-felicia: harness acabat amb codi 0
+[11/12 01:44:53] alia-2606-flores8-felicia: carregant ALIA-40b-instruct-2606-Q8_0.gguf
+[11/12 01:45:03] alia-2606-flores8-felicia: servidor a punt; llanço les avaluacions CLAM
+[11/12 08:17:02] alia-2606-flores8-felicia: harness acabat amb codi 0
+[11/12 08:17:02] === FI === bé: qwen3.6-35b, muse-glimmer-30b, inkling2-mini, gpt-oss-120b, small4, alia-2606 | incidències: cap

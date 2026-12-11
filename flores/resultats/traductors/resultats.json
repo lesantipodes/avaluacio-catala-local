@@ -1,0 +1,458 @@
+{
+ "qwen4-calibra": {
+  "de-ca": {
+   "comet": 0.6669987578317523,
+   "n": 400
+  },
+  "ca-de": {
+   "comet": 0.7509766608849168,
+   "n": 400
+  }
+ },
+ "qwen4-calibra2": {
+  "de-ca": {
+   "comet": 0.8531864236295224,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8538576553016901,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "index35b": {
+  "de-ca": {
+   "comet": 0.8661570647358894,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "fr-ca": {
+   "comet": 0.8751883175969124,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.8738782577216625,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8789612494409085,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8878183165192604,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8698239383101464,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8663772508502007,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-fr": {
+   "comet": 0.8783328375220298,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8885181219875813,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8853007079660893,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8935313120484352,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8684598748385907,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "salamandrata": {
+  "de-ca": {
+   "comet": 0.8685089662671089,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "fr-ca": {
+   "comet": 0.8762918831408024,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.8754253850877285,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8780032393336296,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8887676671147346,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8694644702970982,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8637476974725723,
+   "n": 400,
+   "sospitoses": 1
+  },
+  "ca-fr": {
+   "comet": 0.8757583916187286,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8870643557608128,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8909497654438019,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8975864925980568,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8669048567116261,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "index9b": {
+  "de-ca": {
+   "comet": 0.8608278941363097,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "fr-ca": {
+   "comet": 0.875017297565937,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.870322704911232,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8791987745463848,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8845406261086464,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8701670485734939,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8622591312229634,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-fr": {
+   "comet": 0.8729667902737855,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8833925328031182,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8865791285037994,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8924764497578144,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8683853194117546,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "nailong9b": {
+  "de-ca": {
+   "comet": 0.8604876805096865,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "fr-ca": {
+   "comet": 0.8734017936885357,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.8694774217903614,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8782412233948708,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8844496412575245,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8700147013366223,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8614886660873889,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-fr": {
+   "comet": 0.8725517141073942,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8833728255704045,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8840079545974732,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8913334690034389,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8681288133561611,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "eurollm": {
+  "de-ca": {
+   "comet": 0.857128188163042,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "fr-ca": {
+   "comet": 0.8684341456741095,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.8674151769280434,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8741290411353111,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8789748055487872,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8633875371515751,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8598493303358555,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-fr": {
+   "comet": 0.8733548945188523,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8849620912969113,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8865209253132343,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8875734259188175,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8664228118956089,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "translategemma": {
+  "de-ca": {
+   "comet": 0.8649049104750156,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "fr-ca": {
+   "comet": 0.8755721601843834,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.8725738371908665,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8783110100030899,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8848603998124599,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8703828918933868,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8628504686057568,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-fr": {
+   "comet": 0.8758798845112323,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8901063013076782,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8831176067888736,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8910601733624935,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8707098513841629,
+   "n": 400,
+   "sospitoses": 0
+  }
+ },
+ "eurollm-sistema": {
+  "de-ca": {
+   "comet": 0.8558054698258638,
+   "n": 400,
+   "sospitoses": 1
+  },
+  "fr-ca": {
+   "comet": 0.8680591199547052,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "it-ca": {
+   "comet": 0.8668070683628321,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "pt-ca": {
+   "comet": 0.8716637869179249,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "en-ca": {
+   "comet": 0.8798513952642679,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "es-ca": {
+   "comet": 0.8632194194197654,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-de": {
+   "comet": 0.8589933077991009,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-fr": {
+   "comet": 0.8697625203430652,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-it": {
+   "comet": 0.8795012252032757,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-pt": {
+   "comet": 0.8864062540233135,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-en": {
+   "comet": 0.8865950863063335,
+   "n": 400,
+   "sospitoses": 0
+  },
+  "ca-es": {
+   "comet": 0.8645498137176036,
+   "n": 400,
+   "sospitoses": 0
+  }
+ }
+}

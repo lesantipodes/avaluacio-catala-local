@@ -1,0 +1,168 @@
+[09/12 12:27:54] === TANDA FLORES DELS TRADUCTORS v1 === models: qwen4-calibra · direccions: de-ca, ca-de · 400 frases
+[09/12 12:28:02] qwen4-calibra: servidor a punt en 8 s
+[09/12 12:33:27] qwen4-calibra de-ca: 400 frases en 325 s · buides: 0 · exemple: ««Ara tenem rates de 4 mesos que tenien diabetis i ja no en tenen», va afegir.»
+[09/12 12:37:54] qwen4-calibra ca-de: 400 frases en 267 s · buides: 0 · exemple: «**German translation:**»
+[09/12 12:38:40] qwen4-calibra de-ca: COMET=0.6670 (35 s de puntuació)
+[09/12 12:39:14] qwen4-calibra ca-de: COMET=0.7510 (34 s de puntuació)
+[09/12 12:39:14] === FI ===
+[09/12 12:44:56] === TANDA FLORES DELS TRADUCTORS v2 === models: qwen4-calibra2 · direccions: de-ca, ca-de · 400 frases
+[09/12 12:45:02] qwen4-calibra2: servidor a punt en 6 s
+[09/12 12:48:50] qwen4-calibra2 de-ca: 400 frases en 228 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim rates de 4 mesos que tenien diabetis i que ja no en tenen», va afegir.»
+[09/12 12:52:22] qwen4-calibra2 ca-de: 400 frases en 213 s · buides: 0 · sospitoses: 0 · exemple: «Wir haben jetzt vier Monate alte Mäuse, die nicht mehr diabetisch sind, obwohl sie es früh»
+[09/12 12:53:07] qwen4-calibra2 de-ca: COMET=0.8532 (34 s de puntuació)
+[09/12 12:53:41] qwen4-calibra2 ca-de: COMET=0.8539 (34 s de puntuació)
+[09/12 12:53:41] === FI ===
+[09/12 12:56:40] === TANDA FLORES DELS TRADUCTORS v2 === models: index35b, salamandrata, index9b, nailong9b, eurollm, translategemma · direccions: de-ca, fr-ca, it-ca, pt-ca, en-ca, es-ca, ca-de, ca-fr, ca-it, ca-pt, ca-en, ca-es · 400 frases
+[09/12 12:56:46] index35b: servidor a punt en 6 s
+[09/12 12:59:54] index35b de-ca: 400 frases en 188 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que havien tingut diabetis i ara ja no la tenen», va afegir»
+[09/12 13:03:01] index35b fr-ca: 400 frases en 188 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que no són diabètics, tot i que abans sí que ho eren», va a»
+[09/12 13:06:10] index35b it-ca: 400 frases en 189 s · buides: 0 · sospitoses: 0 · exemple: ««Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són», ha afegit.»
+[09/12 13:09:15] index35b pt-ca: 400 frases en 185 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim rates de 4 mesos d’edat que no són diabètiques i que abans sí que ho eren», va »
+[09/12 13:12:19] index35b en-ca: 400 frases en 184 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que no són diabètics, però que abans ho eren», va afegir.»
+[09/12 13:15:30] index35b es-ca: 400 frases en 190 s · buides: 0 · sospitoses: 0 · exemple: ««Actualment, tenim ratolins de quatre mesos d’edat que abans solien ser diabètics i que ja»
+[09/12 13:18:22] index35b ca-de: 400 frases en 173 s · buides: 0 · sospitoses: 0 · exemple: «Jetzt haben wir vier Monate alte Mäuse, die nicht diabetisch sind, obwohl sie es früher wa»
+[09/12 13:21:20] index35b ca-fr: 400 frases en 178 s · buides: 0 · sospitoses: 0 · exemple: «« Nous avons maintenant des souris de quatre mois qui ne sont pas diabétiques, bien qu'ell»
+[09/12 13:24:12] index35b ca-it: 400 frases en 172 s · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo topolini di quattro mesi che non sono diabetici, sebbene di solito lo fossero,»
+[09/12 13:27:01] index35b ca-pt: 400 frases en 169 s · buides: 0 · sospitoses: 0 · exemple: «Agora temos ratinhos de quatro meses que não são diabéticos, embora costumavam ser, acresc»
+[09/12 13:29:34] index35b ca-en: 400 frases en 153 s · buides: 0 · sospitoses: 0 · exemple: «Now we have four-month-old mice that are not diabetic, although they used to be, he added.»
+[09/12 13:32:22] index35b ca-es: 400 frases en 168 s · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo, añadió.»
+[09/12 13:33:07] index35b de-ca: COMET=0.8662 (34 s de puntuació)
+[09/12 13:33:41] index35b fr-ca: COMET=0.8752 (34 s de puntuació)
+[09/12 13:34:14] index35b it-ca: COMET=0.8739 (33 s de puntuació)
+[09/12 13:34:46] index35b pt-ca: COMET=0.8790 (32 s de puntuació)
+[09/12 13:35:19] index35b en-ca: COMET=0.8878 (32 s de puntuació)
+[09/12 13:35:52] index35b es-ca: COMET=0.8698 (34 s de puntuació)
+[09/12 13:36:25] index35b ca-de: COMET=0.8664 (33 s de puntuació)
+[09/12 13:37:00] index35b ca-fr: COMET=0.8783 (35 s de puntuació)
+[09/12 13:37:32] index35b ca-it: COMET=0.8885 (32 s de puntuació)
+[09/12 13:38:04] index35b ca-pt: COMET=0.8853 (32 s de puntuació)
+[09/12 13:38:35] index35b ca-en: COMET=0.8935 (31 s de puntuació)
+[09/12 13:39:09] index35b ca-es: COMET=0.8685 (33 s de puntuació)
+[09/12 13:39:11] salamandrata: servidor a punt en 2 s
+[09/12 13:41:10] salamandrata de-ca: 400 frases en 120 s · buides: 0 · sospitoses: 0 · exemple: «"Ara tenim ratolins de quatre mesos que tenien diabetis i ara ja no en tenen", va afegir.»
+[09/12 13:43:13] salamandrata fr-ca: 400 frases en 122 s · buides: 0 · sospitoses: 0 · exemple: «"Ara tenim ratolins de 4 mesos que no són diabètics, mentre que abans ho eren", va afegir.»
+[09/12 13:45:14] salamandrata it-ca: 400 frases en 122 s · buides: 0 · sospitoses: 0 · exemple: «"Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són", va afegir.»
+[09/12 13:47:14] salamandrata pt-ca: 400 frases en 120 s · buides: 0 · sospitoses: 0 · exemple: «"Ara tenim ratolins de 4 mesos d'edat que no són diabètics i que abans eren diabètics", va»
+[09/12 13:49:13] salamandrata en-ca: 400 frases en 119 s · buides: 0 · sospitoses: 0 · exemple: «"Ara tenim ratolins de quatre mesos que no són diabètics i que solien ser-ho", va afegir.»
+[09/12 13:51:14] salamandrata es-ca: 400 frases en 121 s · buides: 0 · sospitoses: 0 · exemple: «"Ara mateix, tenim ratolins de quatre mesos que solien ser diabètics i ara ja no ho són", »
+[09/12 13:53:12] salamandrata ca-de: 400 frases en 118 s · buides: 0 · sospitoses: 1 · exemple: «Jetzt haben wir vier Monate alte Mäuse, die nicht an Diabetes leiden, obwohl sie es früher»
+[09/12 13:55:19] salamandrata ca-fr: 400 frases en 126 s · buides: 0 · sospitoses: 0 · exemple: «Nous avons maintenant des souris de quatre mois qui ne sont pas diabétiques, alors qu'elle»
+[09/12 13:57:16] salamandrata ca-it: 400 frases en 117 s · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo topi di quattro mesi che non sono diabetici, anche se prima lo erano, ha aggiu»
+[09/12 13:59:09] salamandrata ca-pt: 400 frases en 113 s · buides: 0 · sospitoses: 0 · exemple: «Agora temos ratos de quatro meses que não são diabéticos, embora costumassem ser, acrescen»
+[09/12 14:00:53] salamandrata ca-en: 400 frases en 104 s · buides: 0 · sospitoses: 0 · exemple: «We now have four-month-old mice that are not diabetic, even though they used to be, he add»
+[09/12 14:02:47] salamandrata ca-es: 400 frases en 115 s · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo, añadió.»
+[09/12 14:03:25] salamandrata de-ca: COMET=0.8685 (33 s de puntuació)
+[09/12 14:04:00] salamandrata fr-ca: COMET=0.8763 (35 s de puntuació)
+[09/12 14:04:33] salamandrata it-ca: COMET=0.8754 (33 s de puntuació)
+[09/12 14:05:06] salamandrata pt-ca: COMET=0.8780 (33 s de puntuació)
+[09/12 14:05:38] salamandrata en-ca: COMET=0.8888 (33 s de puntuació)
+[09/12 14:06:12] salamandrata es-ca: COMET=0.8695 (34 s de puntuació)
+[09/12 14:06:45] salamandrata ca-de: COMET=0.8637 (33 s de puntuació)
+[09/12 14:07:20] salamandrata ca-fr: COMET=0.8758 (35 s de puntuació)
+[09/12 14:07:53] salamandrata ca-it: COMET=0.8871 (33 s de puntuació)
+[09/12 14:08:25] salamandrata ca-pt: COMET=0.8909 (33 s de puntuació)
+[09/12 14:08:55] salamandrata ca-en: COMET=0.8976 (30 s de puntuació)
+[09/12 14:09:28] salamandrata ca-es: COMET=0.8669 (33 s de puntuació)
+[09/12 14:09:32] index9b: servidor a punt en 4 s
+[09/12 14:14:16] index9b de-ca: 400 frases en 283 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que tenien diabetis i que ara ja no en tenen», va afeg»
+[09/12 14:18:56] index9b fr-ca: 400 frases en 280 s · buides: 0 · sospitoses: 0 · exemple: «« Ara tenim ratolins de 4 mesos que no són diabètics, quan abans sí que ho eren », ha afeg»
+[09/12 14:23:42] index9b it-ca: 400 frases en 286 s · buides: 0 · sospitoses: 0 · exemple: ««Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són», va afegir.»
+[09/12 14:28:22] index9b pt-ca: 400 frases en 280 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que no són diabètics i que abans sí que ho eren», va a»
+[09/12 14:33:04] index9b en-ca: 400 frases en 282 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que no són diabètics i que abans sí que ho eren», va a»
+[09/12 14:37:50] index9b es-ca: 400 frases en 286 s · buides: 0 · sospitoses: 0 · exemple: ««Actualment, tenim ratolins de quatre mesos que abans solien ser diabètics i que ja no ho »
+[09/12 14:42:06] index9b ca-de: 400 frases en 255 s · buides: 0 · sospitoses: 0 · exemple: «Jetzt haben wir vier Monate alte Ratten, die nicht mehr diabetisch sind, obwohl sie es frü»
+[09/12 14:46:27] index9b ca-fr: 400 frases en 261 s · buides: 0 · sospitoses: 0 · exemple: ««Aujourd'hui, nous avons des souris de quatre mois qui ne sont plus diabétiques, alors qu'»
+[09/12 14:50:44] index9b ca-it: 400 frases en 258 s · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo topolini di quattro mesi che non sono diabetici, anche se prima lo erano, aggi»
+[09/12 14:54:48] index9b ca-pt: 400 frases en 244 s · buides: 0 · sospitoses: 0 · exemple: «Agora temos ratinhos de quatro meses que não são diabéticos, embora costumavam ser, acresc»
+[09/12 14:58:22] index9b ca-en: 400 frases en 214 s · buides: 0 · sospitoses: 0 · exemple: «"Now we have four-month-old rats that are not diabetic, even though they used to be," he a»
+[09/12 15:02:25] index9b ca-es: 400 frases en 243 s · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo, añadió.»
+[09/12 15:03:04] index9b de-ca: COMET=0.8608 (34 s de puntuació)
+[09/12 15:03:39] index9b fr-ca: COMET=0.8750 (35 s de puntuació)
+[09/12 15:04:13] index9b it-ca: COMET=0.8703 (34 s de puntuació)
+[09/12 15:04:46] index9b pt-ca: COMET=0.8792 (33 s de puntuació)
+[09/12 15:05:19] index9b en-ca: COMET=0.8845 (33 s de puntuació)
+[09/12 15:05:53] index9b es-ca: COMET=0.8702 (34 s de puntuació)
+[09/12 15:06:26] index9b ca-de: COMET=0.8623 (33 s de puntuació)
+[09/12 15:07:02] index9b ca-fr: COMET=0.8730 (35 s de puntuació)
+[09/12 15:07:37] index9b ca-it: COMET=0.8834 (35 s de puntuació)
+[09/12 15:08:10] index9b ca-pt: COMET=0.8866 (33 s de puntuació)
+[09/12 15:08:42] index9b ca-en: COMET=0.8925 (32 s de puntuació)
+[09/12 15:09:15] index9b ca-es: COMET=0.8684 (33 s de puntuació)
+[09/12 15:09:19] nailong9b: servidor a punt en 4 s
+[09/12 15:14:01] nailong9b de-ca: 400 frases en 282 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que tenien diabetis i ara ja no en tenen», va afegir.»
+[09/12 15:18:42] nailong9b fr-ca: 400 frases en 281 s · buides: 0 · sospitoses: 0 · exemple: «« Ara tenim ratolins de 4 mesos que no són diabètics, tot i que abans ho eren », va afegir»
+[09/12 15:23:28] nailong9b it-ca: 400 frases en 286 s · buides: 0 · sospitoses: 0 · exemple: ««Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són», va afegir.»
+[09/12 15:28:05] nailong9b pt-ca: 400 frases en 277 s · buides: 0 · sospitoses: 0 · exemple: «"Ara tenim ratolins de 4 mesos que no són diabètics i que abans sí que ho eren", va afegir»
+[09/12 15:32:46] nailong9b en-ca: 400 frases en 280 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que no són diabètics i que abans ho eren», va afegir.»
+[09/12 15:37:32] nailong9b es-ca: 400 frases en 287 s · buides: 0 · sospitoses: 0 · exemple: ««Actualment, tenim ratolins de quatre mesos que abans solien ser diabètics i que ja no ho »
+[09/12 15:41:47] nailong9b ca-de: 400 frases en 255 s · buides: 0 · sospitoses: 0 · exemple: «Jetzt haben wir vier Monate alte Ratten, die nicht mehr diabetisch sind, obwohl sie es frü»
+[09/12 15:46:07] nailong9b ca-fr: 400 frases en 260 s · buides: 0 · sospitoses: 0 · exemple: «Aujourd'hui, nous avons des souris de quatre mois qui ne sont pas diabétiques, bien qu'ell»
+[09/12 15:50:23] nailong9b ca-it: 400 frases en 256 s · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo topolini di quattro mesi che non sono diabetici, anche se prima lo erano, aggi»
+[09/12 15:54:27] nailong9b ca-pt: 400 frases en 244 s · buides: 0 · sospitoses: 0 · exemple: «Agora temos ratinhos de quatro meses que não são diabéticos, embora costumavam sê-lo, acre»
+[09/12 15:58:02] nailong9b ca-en: 400 frases en 215 s · buides: 0 · sospitoses: 0 · exemple: «Now we have four-month-old rats that are not diabetic, even though they used to be, he add»
+[09/12 16:02:06] nailong9b ca-es: 400 frases en 244 s · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo, añadió.»
+[09/12 16:02:45] nailong9b de-ca: COMET=0.8605 (34 s de puntuació)
+[09/12 16:03:20] nailong9b fr-ca: COMET=0.8734 (35 s de puntuació)
+[09/12 16:03:54] nailong9b it-ca: COMET=0.8695 (34 s de puntuació)
+[09/12 16:04:27] nailong9b pt-ca: COMET=0.8782 (33 s de puntuació)
+[09/12 16:05:00] nailong9b en-ca: COMET=0.8844 (32 s de puntuació)
+[09/12 16:05:34] nailong9b es-ca: COMET=0.8700 (35 s de puntuació)
+[09/12 16:06:08] nailong9b ca-de: COMET=0.8615 (33 s de puntuació)
+[09/12 16:06:43] nailong9b ca-fr: COMET=0.8726 (36 s de puntuació)
+[09/12 16:07:18] nailong9b ca-it: COMET=0.8834 (35 s de puntuació)
+[09/12 16:07:51] nailong9b ca-pt: COMET=0.8840 (33 s de puntuació)
+[09/12 16:08:22] nailong9b ca-en: COMET=0.8913 (31 s de puntuació)
+[09/12 16:08:56] nailong9b ca-es: COMET=0.8681 (34 s de puntuació)
+[09/12 16:09:00] eurollm: servidor a punt en 4 s
+[09/12 16:15:23] eurollm de-ca: 400 frases en 383 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que han tingut diabetis i ja no la tenen», va afegir.»
+[09/12 16:21:56] eurollm fr-ca: 400 frases en 393 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que no són diabètics, mentre que abans sí que ho eren», ha »
+[09/12 16:28:33] eurollm it-ca: 400 frases en 397 s · buides: 0 · sospitoses: 0 · exemple: «"Tenim rates de quatre mesos que abans eren diabètiques i ara ja no ho són", ha afegit.»
+[09/12 16:34:58] eurollm pt-ca: 400 frases en 385 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos d'edat que no són diabètics i que abans sí que ho eren», va»
+[09/12 16:41:19] eurollm en-ca: 400 frases en 381 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que no són diabètics i que abans sí que ho eren», va afegir»
+[09/12 16:48:00] eurollm es-ca: 400 frases en 401 s · buides: 0 · sospitoses: 0 · exemple: ««Actualment, tenim ratolins de quatre mesos d'edat que abans solien ser diabètics i que ja»
+[09/12 16:53:57] eurollm ca-de: 400 frases en 358 s · buides: 0 · sospitoses: 0 · exemple: «Wir haben jetzt vier Monate alte Mäuse, die keine Diabetiker sind, obwohl sie es normalerw»
+[09/12 17:00:19] eurollm ca-fr: 400 frases en 381 s · buides: 0 · sospitoses: 0 · exemple: «Nous avons maintenant des souris de quatre mois qui ne sont pas diabétiques, alors qu'elle»
+[09/12 17:06:13] eurollm ca-it: 400 frases en 355 s · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo topi di quattro mesi che non sono diabetici, anche se lo erano prima, ha aggiu»
+[09/12 17:11:58] eurollm ca-pt: 400 frases en 344 s · buides: 0 · sospitoses: 0 · exemple: «Agora temos ratos de quatro meses que não são diabéticos, embora costumassem ser, acrescen»
+[09/12 17:17:16] eurollm ca-en: 400 frases en 319 s · buides: 0 · sospitoses: 0 · exemple: «Now we have four-month-old mice that are not diabetic, although they used to be, he added.»
+[09/12 17:23:05] eurollm ca-es: 400 frases en 349 s · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo, añadió.»
+[09/12 17:23:44] eurollm de-ca: COMET=0.8571 (34 s de puntuació)
+[09/12 17:24:18] eurollm fr-ca: COMET=0.8684 (34 s de puntuació)
+[09/12 17:24:52] eurollm it-ca: COMET=0.8674 (34 s de puntuació)
+[09/12 17:25:25] eurollm pt-ca: COMET=0.8741 (33 s de puntuació)
+[09/12 17:25:58] eurollm en-ca: COMET=0.8790 (32 s de puntuació)
+[09/12 17:26:32] eurollm es-ca: COMET=0.8634 (35 s de puntuació)
+[09/12 17:27:06] eurollm ca-de: COMET=0.8598 (34 s de puntuació)
+[09/12 17:27:41] eurollm ca-fr: COMET=0.8734 (35 s de puntuació)
+[09/12 17:28:14] eurollm ca-it: COMET=0.8850 (33 s de puntuació)
+[09/12 17:28:46] eurollm ca-pt: COMET=0.8865 (32 s de puntuació)
+[09/12 17:29:17] eurollm ca-en: COMET=0.8876 (31 s de puntuació)
+[09/12 17:29:50] eurollm ca-es: COMET=0.8664 (33 s de puntuació)
+[09/12 17:29:56] translategemma: servidor a punt en 6 s
+[09/12 17:40:37] translategemma de-ca: 400 frases en 641 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que patien diabetis i que ara ja no en pateixen», va a»
+[09/12 17:51:23] translategemma fr-ca: 400 frases en 646 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que no tenen diabetis, tot i que abans sí que en tenien», v»
+[09/12 18:02:16] translategemma it-ca: 400 frases en 653 s · buides: 0 · sospitoses: 0 · exemple: ««Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són», va afegir.»
+[09/12 18:12:53] translategemma pt-ca: 400 frases en 637 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de 4 mesos que no tenen diabetis, i que abans sí que en tenien», va af»
+[09/12 18:23:28] translategemma en-ca: 400 frases en 636 s · buides: 0 · sospitoses: 0 · exemple: ««Ara tenim ratolins de quatre mesos que no tenen diabetis, tot i que abans sí que en tenie»
+[09/12 18:34:24] translategemma es-ca: 400 frases en 656 s · buides: 0 · sospitoses: 0 · exemple: ««Actualment, tenim ratolins de quatre mesos que abans patien diabetis i que ara ja no la p»
+[09/12 18:44:21] translategemma ca-de: 400 frases en 597 s · buides: 0 · sospitoses: 0 · exemple: «Wir haben jetzt Mäuse, die vier Monate alt sind und nicht mehr an Diabetes leiden, obwohl »
+[09/12 18:54:31] translategemma ca-fr: 400 frases en 610 s · buides: 0 · sospitoses: 0 · exemple: «Nous avons maintenant des souris de quatre mois qui ne sont pas diabétiques, bien qu’elles»
+[09/12 19:04:36] translategemma ca-it: 400 frases en 605 s · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo dei topi di quattro mesi che non sono diabetici, anche se in passato lo erano,»
+[09/12 19:14:15] translategemma ca-pt: 400 frases en 579 s · buides: 0 · sospitoses: 0 · exemple: «Agora temos ratos com quatro meses de idade que não são diabéticos, embora antes o fossem,»
+[09/12 19:22:48] translategemma ca-en: 400 frases en 513 s · buides: 0 · sospitoses: 0 · exemple: «Now we have four-month-old mice that are no longer diabetic, even though they used to be, »
+[09/12 19:32:14] translategemma ca-es: 400 frases en 566 s · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque antes lo eran, añadió.»
+[09/12 19:32:53] translategemma de-ca: COMET=0.8649 (35 s de puntuació)
+[09/12 19:33:27] translategemma fr-ca: COMET=0.8756 (34 s de puntuació)
+[09/12 19:34:02] translategemma it-ca: COMET=0.8726 (34 s de puntuació)
+[09/12 19:34:36] translategemma pt-ca: COMET=0.8783 (34 s de puntuació)
+[09/12 19:35:09] translategemma en-ca: COMET=0.8849 (33 s de puntuació)
+[09/12 19:35:43] translategemma es-ca: COMET=0.8704 (34 s de puntuació)
+[09/12 19:36:16] translategemma ca-de: COMET=0.8629 (33 s de puntuació)
+[09/12 19:36:52] translategemma ca-fr: COMET=0.8759 (36 s de puntuació)
+[09/12 19:37:26] translategemma ca-it: COMET=0.8901 (34 s de puntuació)
+[09/12 19:37:59] translategemma ca-pt: COMET=0.8831 (33 s de puntuació)
+[09/12 19:38:31] translategemma ca-en: COMET=0.8911 (32 s de puntuació)
+[09/12 19:39:04] translategemma ca-es: COMET=0.8707 (33 s de puntuació)
+[09/12 19:39:04] === FI ===
+[10/12 12:17:14] === TANDA FLORES DELS TRADUCTORS v3 === models: eurollm-sistema · direccions: de-ca, fr-ca, it-ca, pt-ca, en-ca, es-ca, ca-de, ca-fr, ca-it, ca-pt, ca-en, ca-es · 400 frases
+[10/12 12:17:18] eurollm-sistema: servidor a punt en 4 s

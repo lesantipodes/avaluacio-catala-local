@@ -1,0 +1,98 @@
+{
+ "de-ca": {
+  "comet": 0.8531289808452129,
+  "n": 400,
+  "buides": 3,
+  "comet_nomes_no_buides": 0.857034732622824,
+  "amb_raonament": 400,
+  "tokens_mitjana": 325.52
+ },
+ "fr-ca": {
+  "comet": 0.8692458337545395,
+  "n": 400,
+  "buides": 0,
+  "comet_nomes_no_buides": 0.8692458337545395,
+  "amb_raonament": 400,
+  "tokens_mitjana": 290.43
+ },
+ "it-ca": {
+  "comet": 0.8649425937235355,
+  "n": 400,
+  "buides": 1,
+  "comet_nomes_no_buides": 0.8662518548935577,
+  "amb_raonament": 400,
+  "tokens_mitjana": 307.0625
+ },
+ "pt-ca": {
+  "comet": 0.873402692079544,
+  "n": 400,
+  "buides": 0,
+  "comet_nomes_no_buides": 0.873402692079544,
+  "amb_raonament": 400,
+  "tokens_mitjana": 315.97
+ },
+ "en-ca": {
+  "comet": 0.8800307740271092,
+  "n": 400,
+  "buides": 1,
+  "comet_nomes_no_buides": 0.8814526670110554,
+  "amb_raonament": 400,
+  "tokens_mitjana": 297.8975
+ },
+ "es-ca": {
+  "comet": 0.8626834473013878,
+  "n": 400,
+  "buides": 0,
+  "comet_nomes_no_buides": 0.8626834473013878,
+  "amb_raonament": 400,
+  "tokens_mitjana": 304.23
+ },
+ "ca-de": {
+  "comet": 0.8523501692712308,
+  "n": 400,
+  "buides": 3,
+  "comet_nomes_no_buides": 0.8569238771419381,
+  "amb_raonament": 400,
+  "tokens_mitjana": 319.335
+ },
+ "ca-fr": {
+  "comet": 0.8721361252665519,
+  "n": 400,
+  "buides": 0,
+  "comet_nomes_no_buides": 0.8721361252665519,
+  "amb_raonament": 400,
+  "tokens_mitjana": 306.515
+ },
+ "ca-it": {
+  "comet": 0.8804112753272056,
+  "n": 400,
+  "buides": 2,
+  "comet_nomes_no_buides": 0.8833596585084446,
+  "amb_raonament": 400,
+  "tokens_mitjana": 301.935
+ },
+ "ca-pt": {
+  "comet": 0.8866534676402807,
+  "n": 400,
+  "buides": 1,
+  "comet_nomes_no_buides": 0.8881156310102993,
+  "amb_raonament": 400,
+  "tokens_mitjana": 292.7125
+ },
+ "ca-en": {
+  "comet": 0.8888105779886246,
+  "n": 400,
+  "buides": 2,
+  "comet_nomes_no_buides": 0.8917558032963144,
+  "amb_raonament": 400,
+  "tokens_mitjana": 244.7975
+ },
+ "ca-es": {
+  "comet": 0.8644674935936928,
+  "n": 400,
+  "buides": 1,
+  "comet_nomes_no_buides": 0.8658412548533657,
+  "amb_raonament": 400,
+  "tokens_mitjana": 275.205
+ }
+}

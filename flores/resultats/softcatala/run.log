@@ -1,0 +1,24 @@
+[11/12 10:26:31] font.json: 400 frases de devtest en 6 llengües · primera en català: «Ara tenim ratolins de quatre mesos que no són diabètics, tot i que solien ser-ho»
+[11/12 10:26:31] === TRADUCCIÓ AMB ELS MODELS DE SOFTCATALÀ === ctranslate2 4.9.2 · 10 direccions · 400 frases
+[11/12 10:26:34] de-ca: 400 frases en 2.9 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «“Ja tenim ratolins de quatre mesos que tenen diabetis i que ja no tenen cap<unk>, va afegi»
+[11/12 10:26:37] fr-ca: 400 frases en 2.7 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «"Tenim ara ratolins de 4 mesos que no són diabètics mentre que ho eren abans", va afegir.»
+[11/12 10:26:40] it-ca: 400 frases en 2.9 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «"Tenim ratolins de quatre mesos que abans eren diabètics i ara ja no ho són", va afegir.»
+[11/12 10:26:44] en-ca: 400 frases en 3.6 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «"Ara tenim ratolins de 4 mesos que no són diabètics que solien ser diabètics", ha afegit.»
+[11/12 10:26:47] es-ca: 400 frases en 2.8 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 1 · exemple: ««Actualment, tenim ratolins de quatre mesos d'edat que abans solien ser diabètics i que ja»
+[11/12 10:26:49] ca-de: 400 frases en 2.6 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «Wir haben jetzt vier Monate alte Mäuse, die nicht diabetikal sind, obwohl sie es früher wa»
+[11/12 10:26:52] ca-fr: 400 frases en 2.7 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «Maintenant, nous avons des souris de quatre mois qui ne sont pas diabétiques, bien qu'ils »
+[11/12 10:26:55] ca-it: 400 frases en 2.6 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «Ora abbiamo topi di quattro mesi che non sono diabetici, anche se erano soliti esserlo, ha»
+[11/12 10:26:57] ca-en: 400 frases en 2.4 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «Now we have four-month mice that are not diabetic, although they used to be, he added.»
+[11/12 10:27:00] ca-es: 400 frases en 2.6 s · pyonmttok 1.38.1 · buides: 0 · sospitoses: 0 · exemple: «Ahora tenemos ratones de cuatro meses que no son diabéticos, aunque solían serlo, añadió.»
+[11/12 10:27:00] === FI DE LA TRADUCCIÓ ===
+[11/12 10:27:40] de-ca: COMET 0.8191 · 33 s
+[11/12 10:28:14] fr-ca: COMET 0.8605 · 34 s
+[11/12 10:28:47] it-ca: COMET 0.8567 · 33 s
+[11/12 10:29:19] en-ca: COMET 0.8681 · 32 s
+[11/12 10:29:53] es-ca: COMET 0.8480 · 34 s
+[11/12 10:30:26] ca-de: COMET 0.7930 · 33 s
+[11/12 10:31:00] ca-fr: COMET 0.8425 · 34 s
+[11/12 10:31:32] ca-it: COMET 0.8559 · 33 s
+[11/12 10:32:03] ca-en: COMET 0.8714 · 30 s
+[11/12 10:32:35] ca-es: COMET 0.8524 · 32 s
+[11/12 10:32:35] === FI DE LA PUNTUACIÓ ===

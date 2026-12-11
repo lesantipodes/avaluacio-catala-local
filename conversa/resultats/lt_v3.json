@@ -1,0 +1,1406 @@
+[
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C1",
+"t": 1,
+"words": 185,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C1",
+"t": 2,
+"words": 172,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C1",
+"t": 3,
+"words": 178,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C1",
+"t": 4,
+"words": 166,
+"n": 5,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C1",
+"t": 5,
+"words": 196,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C1",
+"t": 6,
+"words": 148,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C2",
+"t": 1,
+"words": 187,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C2",
+"t": 2,
+"words": 193,
+"n": 6,
+"nd": 6
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C2",
+"t": 3,
+"words": 150,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C2",
+"t": 4,
+"words": 246,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C2",
+"t": 5,
+"words": 204,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C2",
+"t": 6,
+"words": 155,
+"n": 7,
+"nd": 7
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C3",
+"t": 1,
+"words": 171,
+"n": 5,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C3",
+"t": 2,
+"words": 180,
+"n": 4,
+"nd": 3
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C3",
+"t": 3,
+"words": 161,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C3",
+"t": 4,
+"words": 158,
+"n": 8,
+"nd": 7
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C3",
+"t": 5,
+"words": 173,
+"n": 7,
+"nd": 6
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C3",
+"t": 6,
+"words": 168,
+"n": 2,
+"nd": 1
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C4",
+"t": 1,
+"words": 180,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C4",
+"t": 2,
+"words": 151,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C4",
+"t": 3,
+"words": 153,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C4",
+"t": 4,
+"words": 164,
+"n": 5,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C4",
+"t": 5,
+"words": 166,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C4",
+"t": 6,
+"words": 159,
+"n": 5,
+"nd": 5
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C5",
+"t": 1,
+"words": 182,
+"n": 10,
+"nd": 10
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C5",
+"t": 2,
+"words": 177,
+"n": 5,
+"nd": 5
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C5",
+"t": 3,
+"words": 157,
+"n": 4,
+"nd": 1
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C5",
+"t": 4,
+"words": 165,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C5",
+"t": 5,
+"words": 163,
+"n": 5,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C5",
+"t": 6,
+"words": 178,
+"n": 2,
+"nd": 1
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C6",
+"t": 1,
+"words": 170,
+"n": 5,
+"nd": 5
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C6",
+"t": 2,
+"words": 174,
+"n": 1,
+"nd": 0
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C6",
+"t": 3,
+"words": 135,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C6",
+"t": 4,
+"words": 175,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C6",
+"t": 5,
+"words": 172,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F5-qwen4-high",
+"cond": "m2",
+"conversa": "C6",
+"t": 6,
+"words": 153,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C1",
+"t": 1,
+"words": 120,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C1",
+"t": 2,
+"words": 132,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C1",
+"t": 3,
+"words": 136,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C1",
+"t": 4,
+"words": 119,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C1",
+"t": 5,
+"words": 123,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C1",
+"t": 6,
+"words": 82,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C2",
+"t": 1,
+"words": 119,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C2",
+"t": 2,
+"words": 142,
+"n": 1,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C2",
+"t": 3,
+"words": 140,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C2",
+"t": 4,
+"words": 139,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C2",
+"t": 5,
+"words": 134,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C2",
+"t": 6,
+"words": 113,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C3",
+"t": 1,
+"words": 111,
+"n": 2,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C3",
+"t": 2,
+"words": 127,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C3",
+"t": 3,
+"words": 143,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C3",
+"t": 4,
+"words": 111,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C3",
+"t": 5,
+"words": 131,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C3",
+"t": 6,
+"words": 132,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C4",
+"t": 1,
+"words": 133,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C4",
+"t": 2,
+"words": 136,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C4",
+"t": 3,
+"words": 143,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C4",
+"t": 4,
+"words": 135,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C4",
+"t": 5,
+"words": 140,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C4",
+"t": 6,
+"words": 111,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C5",
+"t": 1,
+"words": 133,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C5",
+"t": 2,
+"words": 122,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C5",
+"t": 3,
+"words": 123,
+"n": 2,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C5",
+"t": 4,
+"words": 123,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C5",
+"t": 5,
+"words": 127,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C5",
+"t": 6,
+"words": 129,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C6",
+"t": 1,
+"words": 126,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C6",
+"t": 2,
+"words": 153,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C6",
+"t": 3,
+"words": 133,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C6",
+"t": 4,
+"words": 129,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C6",
+"t": 5,
+"words": 156,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F2-muse-dflash-low",
+"cond": "m2-ultima",
+"conversa": "C6",
+"t": 6,
+"words": 129,
+"n": 4,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C1",
+"t": 1,
+"words": 175,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C1",
+"t": 2,
+"words": 186,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C1",
+"t": 3,
+"words": 144,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C1",
+"t": 4,
+"words": 149,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C1",
+"t": 5,
+"words": 179,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C1",
+"t": 6,
+"words": 50,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C2",
+"t": 1,
+"words": 156,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C2",
+"t": 2,
+"words": 170,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C2",
+"t": 3,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C2",
+"t": 4,
+"words": 163,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C2",
+"t": 5,
+"words": 170,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C2",
+"t": 6,
+"words": 171,
+"n": 2,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C3",
+"t": 1,
+"words": 183,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C3",
+"t": 2,
+"words": 168,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C3",
+"t": 3,
+"words": 210,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C3",
+"t": 4,
+"words": 175,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C3",
+"t": 5,
+"words": 198,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C3",
+"t": 6,
+"words": 160,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C4",
+"t": 1,
+"words": 152,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C4",
+"t": 2,
+"words": 188,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C4",
+"t": 3,
+"words": 170,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C4",
+"t": 4,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C4",
+"t": 5,
+"words": 183,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C4",
+"t": 6,
+"words": 171,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C5",
+"t": 1,
+"words": 178,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C5",
+"t": 2,
+"words": 175,
+"n": 5,
+"nd": 4
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C5",
+"t": 3,
+"words": 146,
+"n": 1,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C5",
+"t": 4,
+"words": 182,
+"n": 6,
+"nd": 6
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C5",
+"t": 5,
+"words": 175,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C5",
+"t": 6,
+"words": 159,
+"n": 2,
+"nd": 1
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C6",
+"t": 1,
+"words": 173,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C6",
+"t": 2,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C6",
+"t": 3,
+"words": 164,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C6",
+"t": 4,
+"words": 178,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C6",
+"t": 5,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F11-cadena-qwen4-muse-low",
+"cond": "unica",
+"conversa": "C6",
+"t": 6,
+"words": 152,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C1",
+"t": 2,
+"words": 185,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C1",
+"t": 2,
+"words": 186,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C1",
+"t": 3,
+"words": 142,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C1",
+"t": 3,
+"words": 145,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C1",
+"t": 4,
+"words": 71,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C1",
+"t": 4,
+"words": 149,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C1",
+"t": 6,
+"words": 49,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C1",
+"t": 6,
+"words": 50,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C2",
+"t": 1,
+"words": 156,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C2",
+"t": 1,
+"words": 156,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C2",
+"t": 3,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C2",
+"t": 3,
+"words": 167,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C2",
+"t": 5,
+"words": 170,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C2",
+"t": 5,
+"words": 171,
+"n": 5,
+"nd": 5
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C2",
+"t": 6,
+"words": 170,
+"n": 1,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C2",
+"t": 6,
+"words": 172,
+"n": 3,
+"nd": 2
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C3",
+"t": 1,
+"words": 183,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C3",
+"t": 1,
+"words": 183,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C3",
+"t": 5,
+"words": 197,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C3",
+"t": 5,
+"words": 198,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C3",
+"t": 6,
+"words": 161,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C3",
+"t": 6,
+"words": 159,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C4",
+"t": 1,
+"words": 152,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C4",
+"t": 1,
+"words": 152,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C4",
+"t": 2,
+"words": 188,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C4",
+"t": 2,
+"words": 189,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C4",
+"t": 3,
+"words": 171,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C4",
+"t": 3,
+"words": 170,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C4",
+"t": 4,
+"words": 167,
+"n": 1,
+"nd": 1
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C4",
+"t": 4,
+"words": 167,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C4",
+"t": 5,
+"words": 184,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C4",
+"t": 5,
+"words": 182,
+"n": 6,
+"nd": 6
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C5",
+"t": 1,
+"words": 179,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C5",
+"t": 1,
+"words": 178,
+"n": 3,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C5",
+"t": 3,
+"words": 146,
+"n": 1,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C5",
+"t": 3,
+"words": 147,
+"n": 1,
+"nd": 0
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C5",
+"t": 4,
+"words": 183,
+"n": 6,
+"nd": 6
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C5",
+"t": 4,
+"words": 181,
+"n": 6,
+"nd": 6
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C5",
+"t": 6,
+"words": 159,
+"n": 4,
+"nd": 3
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C5",
+"t": 6,
+"words": 159,
+"n": 4,
+"nd": 3
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C6",
+"t": 2,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C6",
+"t": 2,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C6",
+"t": 3,
+"words": 164,
+"n": 2,
+"nd": 2
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C6",
+"t": 3,
+"words": 162,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C6",
+"t": 4,
+"words": 177,
+"n": 4,
+"nd": 4
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C6",
+"t": 4,
+"words": 179,
+"n": 5,
+"nd": 5
+},
+{
+"formula": "F10-cadena-qwen4-qwen3.8-raonament",
+"cond": "unica",
+"conversa": "C6",
+"t": 5,
+"words": 167,
+"n": 0,
+"nd": 0
+},
+{
+"formula": "F5-original-dels-24-torns-de-F10",
+"cond": "unica",
+"conversa": "C6",
+"t": 5,
+"words": 167,
+"n": 0,
+"nd": 0
+}
+]

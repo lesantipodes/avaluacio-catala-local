@@ -39,7 +39,7 @@ Les tres àncores existeixen exactament per mesurar l'efecte agregat d'aquestes 
 
 - `clam_run.py` — orquestrador: registra els models al harness, serveix cadascun amb llama-server i executa `run_evals.py` contra el servidor propi (`--llama-server-url`).
 - `resultats/` — els JSON per model tal com els escriu el harness (`results_*_felicia.json`) i la taula agregada amb la validació d'àncores (`RESULTATS.md`).
-- `excepcions-harness.md` — els tractaments excepcionals (gpt-oss-120b, Inkling 2 Mini) i els tres pedaços locals del harness que els fan mesurables, amb el procediment per reaplicar-los; oferts com a contribució upstream.
+- `excepcions-harness.md` — els tractaments excepcionals (gpt-oss-120b, Inkling 2 Mini), els quatre pedaços locals del harness, amb el procediment per reaplicar-los, i el defecte de la versió del 30/09/2026 que deixava sense puntuar les respostes buides a FLORES (corregit aquí l'11/12/2026 per a l'Inkling 2 Mini).
 
 ## Reproducció
 

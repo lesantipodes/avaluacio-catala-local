@@ -1,6 +1,6 @@
 # Tractaments excepcionals i pedaços del harness (ai-eval-catalan)
 
-*Substitueix i amplia `gpt-oss-excepcio.md` (setembre 2026). Estat: 26/11/2026.*
+*Substitueix i amplia `gpt-oss-excepcio.md` (setembre 2026). Estat: 11/12/2026 (afegits els apartats 4 i 5).*
 
 La condició comuna de la tanda és **raonament desactivat**: el harness de Softcatalà l'imposa a cada petició (`reasoning_effort: "none"` + `chat_template_kwargs: {"enable_thinking": false}`). Dos models del planter no tenen mode sense raonament i, amb els pressupostos de generació de les tasques curtes (`max_new_tokens=16` al CatCoLA, 64 al CLUB), el segment de raonament consumia tot el pressupost i el `content` arribava buit: **100% de respostes invàlides** per aritmètica de tokens, no per incapacitat del model. El harness ja resol aquest cas per a Muse Glimmer (esforç baix, `max_tokens` ≥ 256) i gemini-3 («none» → «low», marge 1024); els nostres pedaços afegeixen branques del mateix patró a `inference_params` (`llm/inference.py`), més un canvi de robustesa a `llm/model.py`.
 
@@ -59,9 +59,37 @@ El harness aixeca `RuntimeError` si una resposta de CLUB arriba buida; una sola 
 
 Cap model mesurat abans del 25/11 havia disparat aquesta excepció: no altera cap resultat anterior.
 
+## 4. FLORES ampliat: vuit direccions més — pedaç (d), 08/12/2026 (`llm/model.py`)
+
+El harness mesura quatre direccions de FLORES. Les tasques de lm-eval per a alemany, francès, italià i portuguès ja existeixen (`catalan_bench_flores_de-ca`, etc.), però `model.py` no les admet. El pedaç, aplicat per `../flores/flores_run_v1.py --pedac`, fa dues insercions: els camps d'origen de les quatre llengües a `_FLORES_SOURCE_FIELDS`, i la lectura de la variable d'entorn `FLORES_TASKS`, que substitueix la llista de direccions. Sense la variable, el harness es comporta exactament com abans; els resultats de la tanda ampliada van a fitxers propis (`evals/flores8_*.json`). Còpia prèvia: `model.py.pre-flores-20261208`.
+
+## 5. Defecte conegut de la versió del 30/09/2026: les respostes buides no es puntuen a FLORES
+
+**No és un pedaç nostre: és un defecte del harness en la versió amb què es van fer les tandes de novembre i desembre, i va falsejar un resultat publicat en aquest repositori.**
+
+A `_comet_example` (`llm/model.py`), una frase amb la resposta buida es treu del càlcul de COMET (`if not all((source, reference, hypothesis)): return None`). Softcatalà ho va corregir el 14/10/2026: des de llavors la resposta buida es puntua com a traducció fallida. D'altra banda, la tasca de FLORES de lm-eval atura la generació al primer salt de línia. En un model que escriu sempre una traça de raonament abans de respondre, el tall pot caure dins de la traça i la resposta arriba buida.
+
+Mesurat l'11/12/2026 amb l'Inkling 2 Mini, 20 frases per direcció (de-ca i ca-de): sense el tall, 0 respostes buides de 20 i de 20; amb el tall, 15 de 20 i 15 de 20. El model raona a totes les peticions, amb el servidor en `--reasoning off` o sense, uns 300 tokens per frase.
+
+Efecte sobre els resultats:
+
+| Execució | Frases puntuades (de 400 per direcció) |
+|---|---|
+| Inkling 2 Mini, CLAM del 25–27/11 | en-ca 74 · ca-en 165 · es-ca 115 · ca-es 168 |
+| Inkling 2 Mini, FLORES ampliat del 10/12 | 96–172 |
+| gpt-oss-120b, FLORES ampliat del 10/12 | 389–400 (22 frases sense puntuar de 3.200) |
+| gpt-oss-120b, Muse Glimmer i Mistral Small 4, CLAM | 399 en una o dues direccions |
+| la resta | 400 |
+
+Les execucions de l'Inkling no són vàlides i s'han substituït per una repetició amb `../flores/flores_inkling_v1.py` (sense el tall, amb totes les respostes desades i les 400 frases puntuades); el gpt-oss s'ha repetit pel mateix camí. Vegeu `resultats/RESULTATS.md` i `../flores/RESULTATS.md`.
+
+**Regla:** cada direcció del JSON porta `n` (frases puntuades) i `sample_len` (frases demanades); si no coincideixen, la nota no és comparable. `../comprova_resultats.py` ho revisa per a tots els fitxers del repositori.
+
+Nota sobre el Muse Glimmer: el harness ja li aplica de fàbrica un tractament semblant al dels nostres pedaços (a) i (b) (`reasoning_strength: "low"`, marge de 256 tokens). Són tres, doncs, els models d'aquest repositori que es mesuren raonant.
+
 ## Reaplicació després de `git pull`
 
-Els tres pedaços són locals i el `git pull` del harness els pot desfer. Còpies de seguretat al costat dels fitxers: `inference.py.orig` (abans del pedaç a), `inference.py.pre-inkling-20261125` i `model.py.pre-inkling-20261125` (abans dels pedaços b i c). Procediment: després del `git pull`, comprovar `grep -n '"gpt-oss" in model_name\|"inkling" in model_name' llm/inference.py` i `grep -n 'CLUB QA: resposta buida' llm/model.py`; si falta alguna branca, reaplicar el diff corresponent (els guions d'aplicació amb àncora i `assert` són a la conversa del projecte i al manual de models locals v1.3, §11). Prova de validació: `python3 ~/clam_run_v7.py --models <model> --n-samples 20 --benchmarks catcola` ha de donar `invalid_rate` < 0,1.
+Els quatre pedaços són locals i el `git pull` del harness els pot desfer. Còpies de seguretat al costat dels fitxers: `inference.py.orig` (abans del pedaç a), `inference.py.pre-inkling-20261125` i `model.py.pre-inkling-20261125` (abans dels pedaços b i c). Procediment: després del `git pull`, comprovar `grep -n '"gpt-oss" in model_name\|"inkling" in model_name' llm/inference.py` i `grep -n 'CLUB QA: resposta buida' llm/model.py`; si falta alguna branca, reaplicar el diff corresponent (els guions d'aplicació amb àncora i `assert` són a la conversa del projecte i al manual de models locals v1.3, §11). Prova de validació: `python3 ~/clam_run_v7.py --models <model> --n-samples 20 --benchmarks catcola` ha de donar `invalid_rate` < 0,1.
 
 Historial: pedaç (a) aplicat el 14/09/2026 i reaplicat el 30/09/2026 després de l'última actualització del harness; pedaços (b) i (c) aplicats el 25/11/2026.
 
