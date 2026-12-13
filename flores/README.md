@@ -40,6 +40,7 @@ Per a qui reprodueixi això:
 
 ## Contingut
 
+- `flores_run_v3.py` — la versió actual del guió del harness (13/12/2026): la mateixa tanda, desant les mostres i revisant els comptadors.
 - `flores_run_v1.py`, `flores_trad_v3.py`, `flores_softcatala_v2.py`, `flores_inkling_v1.py`, `flores_raonadors_v2.py` (el de l'Inkling amb el model com a paràmetre; fet servir per al gpt-oss) — els guions, tal com es van executar (les rutes són les de la nostra màquina).
 - `resultats/harness/` — JSON del harness per als deu models generals i registre de la tanda.
 - `resultats/traductors/<model>/<direcció>.jsonl` — origen, referència i traducció de cada frase; `resultats.json`, notes; `run.log`, registre.

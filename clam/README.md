@@ -31,15 +31,16 @@ Aquests resultats i els de la taula publicada de Softcatalà **no són directame
 1. **Quantitzacions**: la taula publicada fa servir Q4_K_M pla; aquí hi ha quantitzacions dinàmiques d'Unsloth (UD), MXFP4 de fàbrica i Q8_0 segons el model (columna de dalt). L'àncora de quantització idèntica és Muse Glimmer 30B.
 2. **Maquinari i backend** diferents (memòria unificada + Vulkan/RADV).
 3. **Raonament**: desactivat, la mateixa condició que documenta Softcatalà (el harness l'imposa a cada petició). Excepcions: **gpt-oss-120b** (format Harmony) i **Inkling 2 Mini** (looped transformer), que no poden desactivar-lo i van córrer amb l'esforç al mínim i marge de tokens ampliat — vegeu `excepcions-harness.md`.
-4. **Versions**: harness i conjunts de dades en la versió del repositori del 13/09/2026 (setembre-octubre) i del 30/09/2026 (novembre i desembre); taula publicada de referència, versió del 06/09/2026. llama.cpp build 10622 (setembre-octubre), 12737 (novembre) i 12986 (desembre); l'àncora Qwen3.5-4B (56,8 local / 57,3 publicat, quant idèntica) acota l'efecte del canvi de motor.
+4. **Versions**: harness i conjunts de dades en la versió del repositori del 13/09/2026 (setembre-octubre) i del 30/09/2026 (novembre i desembre; totes les execucions publicades aquí fins a l'11/12/2026). El 13/12/2026 el harness d'aquesta màquina es va actualitzar a la versió del 04/12/2026, validada amb el Qwen4 (mateixes notes); taula publicada de referència, versió del 06/09/2026. llama.cpp build 10622 (setembre-octubre), 12737 (novembre) i 12986 (desembre); l'àncora Qwen3.5-4B (56,8 local / 57,3 publicat, quant idèntica) acota l'efecte del canvi de motor.
 
 Les tres àncores existeixen exactament per mesurar l'efecte agregat d'aquestes diferències: si els seus CLAM re-executats aquí queden a prop dels publicats, la comparació de la resta és raonable, sempre amb aquest marge com a barra d'error implícita.
 
 ## Contingut
 
-- `clam_run.py` — orquestrador: registra els models al harness, serveix cadascun amb llama-server i executa `run_evals.py` contra el servidor propi (`--llama-server-url`).
+- `clam_run.py` — orquestrador: registra els models al harness, serveix cadascun amb llama-server i executa `run_evals.py` contra el servidor propi (`--llama-server-url`). Des del 13/12/2026 desa les respostes de cada model i, en acabar, avisa de tota nota calculada sobre menys mostres de les demanades.
+- `harness_actualitza.py` — actualitza el harness de Softcatalà conservant els pedaços locals (amb assaig previ i tornada enrere) i hi aplica el pedaç que desa les mostres.
 - `resultats/` — els JSON per model tal com els escriu el harness (`results_*_felicia.json`) i la taula agregada amb la validació d'àncores (`RESULTATS.md`).
-- `excepcions-harness.md` — els tractaments excepcionals (gpt-oss-120b, Inkling 2 Mini), els quatre pedaços locals del harness, amb el procediment per reaplicar-los, i el defecte de la versió del 30/09/2026 que deixava sense puntuar les respostes buides a FLORES (corregit aquí l'11/12/2026 per a l'Inkling 2 Mini).
+- `excepcions-harness.md` — els tractaments excepcionals (gpt-oss-120b, Inkling 2 Mini), els cinc pedaços locals del harness i el defecte de la versió del 30/09/2026 que deixava sense puntuar les respostes buides a FLORES (corregit aquí l'11/12/2026 per a l'Inkling 2 Mini; harness actualitzat el 13/12/2026).
 
 ## Reproducció
 
